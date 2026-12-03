@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.egg-info/
+
+# Raw data and caches: never commit (download from the providers; see README section 1)
+raw/
+cache/
+cache_smoke/
+data/
+*.csv.gz
+*.zip
+*.parquet
+*.npy
+*.npz
+*.pkl
+
+# Model weights: licence-restricted, never commit (hashes are in provenance/)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Run outputs (they live on Drive / in the Zenodo results archive)
+nb0*_smoke/
+nb01/
+nb03/
+nb03_fast/
+nb04/
+nb05/
+nb06/
+nb07_sizes/
+IDS_FM_trust*/
+results/
+
+# Secrets
+*.token
+secrets*
+.secrets*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
