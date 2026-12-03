@@ -1,0 +1,18 @@
+# Pinned versions of the main pipeline (notebooks 01, 03-07), as installed by each notebook's first
+# code cell and recorded in the run manifests (Python 3.13.16 on Google Colab).
+# PyTorch is intentionally NOT pinned so that Colab keeps its CUDA build; the reported runs used
+# torch 2.14.1+cu130 (CUDA 13.0). Full environment: docs/pip_freeze_nb07_A100_2026-12-03.txt
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+pyarrow==21.0.0
+scipy==1.15.3
+matplotlib==3.10.3
+xgboost==3.4.1
+lightgbm==4.7.0
+tabpfn==10.2.0
+tabicl==2.2.0
+tabpfn-extensions[many_class]==0.6.3
+python-docx==1.2.0
+# not pinned in the notebooks; version recorded in the notebook 07 manifest:
+psutil==5.9.5

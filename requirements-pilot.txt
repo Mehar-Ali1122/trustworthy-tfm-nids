@@ -1,0 +1,12 @@
+# Pins of the exploratory pilot, notebook 02 only (no reported number comes from it).
+# Note: scikit-learn differs from the main pipeline (1.9.1 here vs 1.7.2); use a separate runtime.
+tabpfn==10.2.0
+tabicl==2.2.0
+tabpfn-extensions[many_class]==0.6.3
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+scikit-learn==1.9.1
+skrub==0.10.1
+nvidia-ml-py==13.615.71
+psutil==7.2.2

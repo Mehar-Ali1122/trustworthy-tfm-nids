@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper (preferred-citation) and this software release."
+title: "Trustworthy tabular foundation models for network intrusion detection: code"
+type: software
+version: v1.0.0
+# date-released: YYYY-MM-DD   # FILL on the day of the GitHub release, then uncomment
+license: MIT
+repository-code: "https://github.com/Mehar-Ali1122/trustworthy-tfm-nids"
+# doi: 10.5281/zenodo.XXXXXXX  # FILL with the concept DOI after the first release, then uncomment
+abstract: >-
+  Colab notebooks and libraries for a leakage-controlled evaluation of tabular foundation models
+  (TabPFN v3.5, TabICL v2) against tuned XGBoost and LightGBM for network intrusion detection on
+  CIC-IDS2017 (original and corrected) and the NetFlow v3 versions of UNSW-NB15, ToN-IoT and
+  CSE-CIC-IDS2018: accuracy under random, deduplicated, temporal and cross-network splits and
+  matched training sizes; calibration; split, Mondrian and weighted conformal prediction and
+  conformal risk control; explanation faithfulness, context-label randomisation and shortcut
+  reliance; paired bootstrap tests with Holm correction.
+keywords:
+  - network intrusion detection
+  - tabular foundation models
+  - TabPFN
+  - TabICL
+  - calibration
+  - conformal prediction
+  - explainable AI
+  - data leakage
+  - distribution shift
+authors:
+  - family-names: Ali
+    given-names: Mehar
+    orcid: "https://orcid.org/0009-0009-0564-7261"
+    affiliation: "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan"
+  - family-names: Ullah
+    given-names: Saad
+    affiliation: "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan"
+preferred-citation:
+  type: article
+  title: "Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift"  # FILL: final title
+  authors:
+    - family-names: Ali
+      given-names: Mehar
+      orcid: "https://orcid.org/0009-0009-0564-7261"
+    - family-names: Ullah
+      given-names: Saad
+  journal: "Computers & Security"
+  year: 2026
+  status: submitted   # change to 'in-press' / remove when published, and add doi, volume, pages
