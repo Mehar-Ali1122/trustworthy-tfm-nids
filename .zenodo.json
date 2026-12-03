@@ -1,0 +1,35 @@
+{
+  "title": "Trustworthy tabular foundation models for network intrusion detection: code (v1.0.0)",
+  "upload_type": "software",
+  "description": "<p>Code accompanying the paper <em>Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift</em> (M. Ali and S. Ullah; submitted to Computers &amp; Security).</p><p>Seven Google Colab notebooks with their libraries and builder scripts evaluate the tabular foundation models TabPFN (v3.5 weights) and TabICL (v2 checkpoint) against tuned XGBoost and LightGBM for network intrusion detection. The data are CIC-IDS2017 (original and corrected by Engelen et al.) and the NetFlow v3 versions of UNSW-NB15, ToN-IoT and CSE-CIC-IDS2018. The analyses cover accuracy under random, deduplicated, temporal and cross-network splits and at matched training sizes (1k, 10k, 50k rows); calibration; split, Mondrian and weighted conformal prediction and conformal risk control; explanation faithfulness, a context-label randomisation test and shortcut reliance; and paired two-level bootstrap tests with Holm correction. Executed notebooks of the reported runs, pinned package versions, library hashes and the SHA-256 of the model weights are included.</p><p>No raw data and no model weights are included. The datasets must be downloaded from their providers, and the TabPFN weights require accepting Prior Labs' non-commercial licence. The result archives (predictions, tables, figures, statistics) are deposited as a separate Zenodo dataset.</p>",
+  "creators": [
+    {
+      "name": "Ali, Mehar",
+      "affiliation": "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan",
+      "orcid": "0009-0009-0564-7261"
+    },
+    {
+      "name": "Ullah, Saad",
+      "affiliation": "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "version": "v1.0.0",
+  "language": "eng",
+  "keywords": [
+    "network intrusion detection",
+    "tabular foundation models",
+    "TabPFN",
+    "TabICL",
+    "XGBoost",
+    "LightGBM",
+    "calibration",
+    "conformal prediction",
+    "explainable AI",
+    "data leakage",
+    "distribution shift",
+    "CIC-IDS2017",
+    "NetFlow"
+  ]
+}
