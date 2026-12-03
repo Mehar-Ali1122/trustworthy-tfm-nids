@@ -2,10 +2,13 @@
 
 Code for the paper:
 
-> **Mehar Ali and Saad Ullah.** *Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift.* Submitted to *Computers & Security*. <!-- FILL: final title and status -->
+> **Mehar Ali and Saad Ullah.** *Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift.* Manuscript in preparation for *Computers & Security*.
 
-[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- FILL after the first GitHub release -->
-Results archive: https://doi.org/10.5281/zenodo.YYYYYYY <!-- FILL after the dataset upload -->
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788887.svg)](https://doi.org/10.5281/zenodo.24788887)
+[![Results DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789045.svg)](https://doi.org/10.5281/zenodo.24789045)
+
+- **Code** (this repository, release v1.0.0): https://doi.org/10.5281/zenodo.24788887
+- **Results archive** (predictions, tables, figures, statistics; v1.0): https://doi.org/10.5281/zenodo.24789045
 
 ## Overview
 
@@ -190,8 +193,17 @@ Please cite the paper and the software. The software citation is in `CITATION.cf
   year      = {2026},
   version   = {v1.0.0},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
+  doi       = {10.5281/zenodo.24788887},
   url       = {https://github.com/Mehar-Ali1122/trustworthy-tfm-nids}
+}
+
+@dataset{ali_ullah_2026_tfm_nids_results,
+  author    = {Ali, Mehar and Ullah, Saad},
+  title     = {Results archive for "Are tabular foundation models trustworthy intrusion detectors?": predictions, tables, figures and statistics (v1.0)},
+  year      = {2026},
+  version   = {v1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24789045}
 }
 ```
 

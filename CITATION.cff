@@ -3,10 +3,10 @@ message: "If you use this software, please cite the paper (preferred-citation) a
 title: "Trustworthy tabular foundation models for network intrusion detection: code"
 type: software
 version: v1.0.0
-# date-released: YYYY-MM-DD   # FILL on the day of the GitHub release, then uncomment
+date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/Mehar-Ali1122/trustworthy-tfm-nids"
-# doi: 10.5281/zenodo.XXXXXXX  # FILL with the concept DOI after the first release, then uncomment
+doi: 10.5281/zenodo.24788887
 abstract: >-
   Colab notebooks and libraries for a leakage-controlled evaluation of tabular foundation models
   (TabPFN v3.5, TabICL v2) against tuned XGBoost and LightGBM for network intrusion detection on
@@ -35,7 +35,7 @@ authors:
     affiliation: "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan"
 preferred-citation:
   type: article
-  title: "Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift"  # FILL: final title
+  title: "Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift"
   authors:
     - family-names: Ali
       given-names: Mehar
@@ -44,4 +44,4 @@ preferred-citation:
       given-names: Saad
   journal: "Computers & Security"
   year: 2026
-  status: submitted   # change to 'in-press' / remove when published, and add doi, volume, pages
+  status: in-preparation   # update when submitted / published, and add doi, volume, pages
