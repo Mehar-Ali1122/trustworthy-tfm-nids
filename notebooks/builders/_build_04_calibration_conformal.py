@@ -13,7 +13,7 @@ def code(s): cells.append({"cell_type": "code", "metadata": {}, "execution_count
 md(r"""
 # Notebook 04: Calibration, conformal reliability and selective prediction
 
-**Project:** Trustworthy tabular foundation models for network intrusion detection (target: *Computers & Security*).
+**Project:** Trustworthy tabular foundation models for network intrusion detection.
 
 This notebook asks whether the probabilities of **XGBoost, LightGBM, TabPFN and TabICL** can be trusted, and whether conformal guarantees still hold when the traffic shifts. It **retrains nothing**: it reads the predictions that Notebook 03 saved for the calibration and test samples of every run, so the four models are exactly the ones compared in Notebook 03. **No GPU is needed.**
 

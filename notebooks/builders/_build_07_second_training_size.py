@@ -30,7 +30,7 @@ def take(i, s=None):
 md(r"""
 # Notebook 07: Second matched training size (learning curve)
 
-**Project:** Trustworthy tabular foundation models for network intrusion detection (target: *Computers & Security*).
+**Project:** Trustworthy tabular foundation models for network intrusion detection.
 
 Notebook 03 compared the foundation models with tuned trees at **one** matched training size (10,000 rows). A single size cannot show whether the foundation models' advantage over trees at equal data (or their gap to full-data trees) is a property of the models or of that particular size. This notebook adds **1,000 and 50,000 rows** and builds the learning curve 1k → 10k → 50k, with the full-data trees of Notebook 03 as the ceiling.
 

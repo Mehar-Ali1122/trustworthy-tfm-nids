@@ -12,7 +12,7 @@ def code(s): cells.append({"cell_type": "code", "metadata": {}, "execution_count
 md(r"""
 # Notebook 03: Model comparison under leakage-controlled, temporal and cross-network evaluation
 
-**Project:** Trustworthy tabular foundation models for network intrusion detection (target: *Computers & Security*).
+**Project:** Trustworthy tabular foundation models for network intrusion detection.
 
 This notebook trains and evaluates **XGBoost, LightGBM, TabPFN and TabICL** on the final split files written by Notebook 01. It saves every prediction (test and calibration samples) so that Notebook 04 (calibration and conformal prediction) and Notebook 05 (explanations) reuse exactly the same models' outputs. All figures and tables are built only from the result files this notebook writes.
 

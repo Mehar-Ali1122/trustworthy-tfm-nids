@@ -13,7 +13,7 @@ def code(s): cells.append({"cell_type": "code", "metadata": {}, "execution_count
 md(r"""
 # Notebook 06: Statistical tests on the saved results, and the results freeze
 
-**Project:** Trustworthy tabular foundation models for network intrusion detection (target: *Computers & Security*).
+**Project:** Trustworthy tabular foundation models for network intrusion detection.
 
 This notebook **retrains nothing and needs no GPU**. It reads the outputs that Notebooks 01, 03, 04 and 05 saved on Drive, adds the statistical tests the evidence summary found missing, and then freezes the results folder so that no number in the paper can change afterwards.
 

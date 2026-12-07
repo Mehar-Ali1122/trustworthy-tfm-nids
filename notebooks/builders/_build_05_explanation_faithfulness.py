@@ -13,7 +13,7 @@ def code(s): cells.append({"cell_type": "code", "metadata": {}, "execution_count
 md(r"""
 # Notebook 05: Explanation faithfulness, context-label randomisation and shortcut features
 
-**Project:** Trustworthy tabular foundation models for network intrusion detection (target: *Computers & Security*).
+**Project:** Trustworthy tabular foundation models for network intrusion detection.
 
 This notebook asks whether the explanations of **XGBoost, LightGBM, TabPFN and TabICL** can be trusted (research question 5 of the brief, RQ4 of the contributions document). It explains **the same models that Notebook 03 evaluated**: Notebook 03 saved predictions, not models, so each model is refitted here from the same rows, seeds and hyperparameters, and section 7 checks that the refitted model reproduces Notebook 03's saved test predictions on the explained flows.
 
