@@ -2,7 +2,7 @@
 
 Code for the paper:
 
-> **Mehar Ali and Saad Ullah.** *Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift.* Manuscript in preparation for *Computers & Security*.
+> **Mehar Ali and Saad Ullah.** *Are tabular foundation models trustworthy intrusion detectors? A leakage-controlled evaluation of accuracy, calibration, conformal guarantees and explanation faithfulness under temporal and cross-network shift.* Manuscript in preparation.
 
 [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788887.svg)](https://doi.org/10.5281/zenodo.24788887)
 [![Results DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789045.svg)](https://doi.org/10.5281/zenodo.24789045)
